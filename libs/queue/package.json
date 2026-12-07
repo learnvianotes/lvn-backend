@@ -12,9 +12,9 @@
   },
   "dependencies": {
     "@lvn-backend/observability": "workspace:*",
-    "@nestjs/common": "^12.6.0",
+    "@nestjs/common": "^12.6.3",
     "@opentelemetry/api": "1.10.0",
-    "bullmq": "^6.7.10"
+    "bullmq": "^6.7.12"
   },
   "devDependencies": {
     "@lvn-backend/testing": "workspace:*"
