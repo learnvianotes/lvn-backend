@@ -13,9 +13,9 @@
   "dependencies": {
     "@lvn-backend/errors": "workspace:*",
     "@lvn/contracts": "workspace:@learnvianotes/contracts@*",
-    "@nestjs/common": "^12.6.0",
-    "@nestjs/core": "^12.6.0",
-    "@nestjs/graphql": "14.2.1",
+    "@nestjs/common": "^12.6.3",
+    "@nestjs/core": "^12.6.3",
+    "@nestjs/graphql": "14.2.2",
     "reflect-metadata": "^0.2.2"
   }
 }
