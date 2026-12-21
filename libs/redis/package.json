@@ -11,8 +11,8 @@
     "test": "NODE_OPTIONS=--experimental-vm-modules jest"
   },
   "dependencies": {
-    "@nestjs/common": "^12.6.0",
-    "ioredis": "^6.1.0"
+    "@nestjs/common": "^12.7.3",
+    "ioredis": "^6.2.0"
   },
   "devDependencies": {
     "@lvn-backend/testing": "workspace:*"
