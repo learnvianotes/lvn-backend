@@ -12,10 +12,10 @@
   },
   "dependencies": {
     "@lvn/contracts": "workspace:@learnvianotes/contracts@*",
-    "@testcontainers/postgresql": "^12.2.2",
-    "@testcontainers/redis": "^12.2.2",
+    "@testcontainers/postgresql": "^12.2.3",
+    "@testcontainers/redis": "^12.2.3",
     "pg": "^8.23.1",
-    "testcontainers": "^12.2.2"
+    "testcontainers": "^12.2.3"
   },
   "devDependencies": {
     "@types/pg": "^8.23.1"
